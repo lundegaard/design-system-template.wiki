@@ -8,7 +8,7 @@ Design System Template is built on Jekyll, a static site generator which works q
 
 ## Installation
 
-Continue how to[Installation](https://github.com/lundegaard/design-system-template/wiki/Instalation)
+Continue [how to install](https://github.com/lundegaard/design-system-template/wiki/Instalation)
 
 
 

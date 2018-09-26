@@ -2,6 +2,8 @@ Configuration exists in `_config.yml` file.
 
 ## Site settings
 
+Change basic information about design system.
+
 ```
 # Site settings
 title: Design System Template
@@ -13,7 +15,7 @@ url: "https://lundegaard.github.io/" # the base hostname & protocol for your sit
 
 ## Branding
 
-You can customize style basics directly from `_config.yml` file:
+Change branding with your own logo and colors.
 
 ```
 # Overriding default colors
@@ -29,10 +31,14 @@ branding:
 
 ## Analytics and Feedback
 
+You can define your Google Tag Manager container to design system documentation. Simply set your GTM container ID.
+
 ```
 # GTM analytics
 gtm_id: GTM-XXXXXX
 ```
+
+Then you can use [Hotjar](https://www.hotjar.com/) to provide users simple feedback on every page.
 
 ## Customize design
 

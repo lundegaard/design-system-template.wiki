@@ -1,3 +1,15 @@
+Configuration exists in `_config.yml` file.
+
+## Site settings
+
+```
+# Site settings
+title: Design System Template
+author: Lundegaard a.s.
+email: design-systems@lundegaard.eu
+baseurl: "/design-system-template" # the subpath of your site, e.g. /blog
+url: "https://lundegaard.github.io/" # the base hostname & protocol for your site
+```
 
 ## Branding
 
@@ -12,7 +24,7 @@ branding:
   main_background_color: '#fff'
 ```
 
-# Analytics and Feedback
+## Analytics and Feedback
 
 ### Customize design
 

@@ -1,8 +1,8 @@
-If you want create design system content, you will need to understand project structure.
+If you want manage design system content, you will need to understand project structure.
 
-Folders starding with underscore `_` play special role for Jekyll. To understand those folders read article about [Jekyll directory structure](https://jekyllrb.com/docs/structure/).
+Folders starting with an underscore `_` play the special role for Jekyll. To understand those folders read the article about [Jekyll directory structure](https://jekyllrb.com/docs/structure/).
 
-Other .md files and folders contains content of the design system.
+Other folders and .md files contain content of the design system. We usually use this structure of content, but you can modify it according yours needs.
 
 ```
 design-system-template/

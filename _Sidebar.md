@@ -1,3 +1,4 @@
+* Home
 * Installation
 * Directory structure
 * Create content

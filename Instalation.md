@@ -1,7 +1,7 @@
 There exists two ways how to use this template:
 
 * **Direct use** - the most straightforward is fork this repo and directly edit files in it.
-* **Theme use** - more flexible way is use this repository as theme for your own design system. This approach enable to split appearance of DS from its content. More suitable for agencies who delivers different design systems for several agencies.
+* **Theme use** - more flexible way is use this repository as theme for your own design system. This approach enable to split appearance of DS from its content. More suitable for agencies who delivers different design systems for several clients.
 
 ## Direct use
 

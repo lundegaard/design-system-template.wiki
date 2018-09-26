@@ -38,7 +38,9 @@ gtm_id: GTM-XXXXXX
 
 Even when you [using design system template as theme](https://github.com/lundegaard/design-system-template/wiki/Instalation#use-as-jekyll-theme) you can overwrite any theme file (layouts, HTML, CSS etc.). Simply duplicate file in your design system and Jekyll will use your version instead theme version of file.
 
-For instance if you want to make more sophisticated changes, you can customize design directly with styles located in `_sass/` or with main CSS file located in `/assets/css/style-guide.scss`.
+### Change design
+
+If you want to make more sophisticated changes, you can customize design directly with styles located in `_sass/` or with main CSS file located in `/assets/css/style-guide.scss`.
 
 
 ### Change footer

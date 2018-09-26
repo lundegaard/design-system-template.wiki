@@ -20,8 +20,9 @@ At the begging (between `---`) each file contains [Front Matter excerpt](https:/
 | title        | Name of page, propagate to title of page. |
 | description  | Additional description |
 | permalink    | Additional url of page. If you don`t set, will be generated automatically (recommended) |
-| order        | Define position in navigation. |
-| group        | Define group of page in navigation |
+| group        | Define group of page in navigation. [See navigation](https://github.com/lundegaard/design-system-template/wiki/Navigation) |
+| order        | Define position in navigation. [See navigation](https://github.com/lundegaard/design-system-template/wiki/Navigation) |
+
 
 Rest of file contains content in Markdown syntax. See [how to use Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 

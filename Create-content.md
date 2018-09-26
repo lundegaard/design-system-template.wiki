@@ -107,3 +107,24 @@ Secondly you have to create pattern in _patterns/ directory. Create file with na
     ```
 
 This source code is provided by developers and is example of usage of component.
+
+
+### Landing page
+
+If you have list of components (or other group of pages), you can create summary page. This is landing page layout purpose.
+
+    ```
+    ---
+    layout: component-category
+    title: Overview
+    group: components
+    order: 1
+    permalink: /components/
+    description: Component overview description
+    ---
+    ```
+
+You do not need to define content of page. Layout simple takes other page in group `component` and create summary from them (from title and description).
+
+[See example](https://lundegaard.github.io/design-system-template/components/)
+

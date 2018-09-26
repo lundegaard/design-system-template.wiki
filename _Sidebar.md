@@ -1,14 +1,14 @@
 * Installation
 * Create content
-** Basic page
-** Component page
-** Landing page
+  * Basic page
+  * Component page
+  * Landing page
 * Navigation
 * Preview snippets
-** Pattern preview
-** Icons preview
-** Colors preview
+  * Pattern preview
+  * Icons preview
+  * Colors preview
 * Configuration
-** Branding
-** Analytics and Feedback
-** Footer
+  * Branding
+  * Analytics and Feedback
+  * Footer

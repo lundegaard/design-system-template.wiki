@@ -22,6 +22,6 @@ If you have similar pages (for instance components) you probably want represent 
     group: guidelines
     ```
 
-### Links ordering
+### Ordering
 
 Links in groups are sorted alphabetically by their title. If you want customize order, use `order` attribute in Front Matter section of page. [See create content](https://github.com/lundegaard/design-system-template/wiki/Create-content).

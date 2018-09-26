@@ -12,9 +12,9 @@ Content of each page is saved in .md file, which Jekyll understands and can crea
     Lorem ipsum
     ```
 
-At the begging (between `---`) each file contains [Front Matter excerpt](https://jekyllrb.com/docs/front-matter/), which defines meta information about page.
+At the begging (between `---`) each file contains [Front Matter excerpt](https://jekyllrb.com/docs/front-matter/), which defines meta information about page. Rest of file contains content in Markdown syntax. See [how to use Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
-| Metadata     | Description |
+| Front Matter metadata     | Description |
 |--------------|-------------|
 | layout       | Defines which templates will be used for creating the page. Design system templates defines page, component and landing layout |
 | title        | Name of page, propagate to title of page. |
@@ -22,9 +22,6 @@ At the begging (between `---`) each file contains [Front Matter excerpt](https:/
 | permalink    | Additional url of page. If you don`t set, will be generated automatically (recommended) |
 | group        | Define group of page in navigation. [See navigation](https://github.com/lundegaard/design-system-template/wiki/Navigation) |
 | order        | Define position in navigation. [See navigation](https://github.com/lundegaard/design-system-template/wiki/Navigation) |
-
-
-Rest of file contains content in Markdown syntax. See [how to use Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 ## Layouts
 

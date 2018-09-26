@@ -26,46 +26,4 @@ You can use Design System Template as Jekyll theme. Future propagation of change
 
   and run `bundle install` to install the plugin
 
-3. Create `_config.yml` file with content
-
-```
-# Site settings
-title: Design System Template
-author: Lundegaard a.s.
-email: design-systems@lundegaard.eu
-baseurl: "/design-system-template" # the subpath of your site, e.g. /blog
-url: "https://lundegaard.github.io/" # the base hostname & protocol for your site
-
-# Build settings
-markdown: kramdown
-plugins:
-  - jekyll-feed
-
-# Setup pattern collection
-collections:
-  patterns:
-    output: true
-
-# Overriding default colors
-branding:
-  logo_path: '/assets/logo.svg'
-  navigation_background_color: '#eee'
-  navigation_link_color: '#444'
-  navigation_link_color_hover: 'gray'
-  main_background_color: '#fff'
-  highlight_color: '#444'
-  code_background_color: '#f9f9f9'
-  
-# GTM analytics
-gtm_id: GTM-XXXXXX
-```
-
-  Note: If you are using a Jekyll version less than 3.5.0, use the `gems` key instead of `plugins`.
-
-4. Add the following to your site's `_config.yml` to choose your theme
-
-  ```yml
-  remote_theme: lundegaard/design-system-template
-  ```
-
-  Note: You may also optionally specify a branch, tag, or commit to use by appending an `@` and the Git ref (e.g., `lundegaard/design-system-template@v1.0.0`). If you don't specify a Git ref, the `master` branch will be used.
+4. Copy `_config.yml` file from this repository and uncomment line with `remote_theme: lundegaard/design-system-template`. Note: You may also specify a branch, tag, or commit to use by appending an `@` and the Git ref (e.g., `lundegaard/design-system-template@v1.0.0`). If you don't specify a Git ref, the `master` branch of the theme will be used.

@@ -1,5 +1,5 @@
 
-Design System Template is tool for documentation principles and components of Design Systems.In [Lundegaard](https://www.lundegaard.eu/) we use it for documenting our clients design systems.
+Design System Template is tool for documentation principles and components of Design Systems. In [Lundegaard](https://www.lundegaard.eu/) we use it for documenting our clients design systems.
 
 ## Jekyll
 

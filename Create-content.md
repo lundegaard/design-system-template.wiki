@@ -30,8 +30,9 @@ Rest of file contains content in Markdown syntax. See [how to use Markdown](http
 The Design system template contains several layouts, which defines character of a page. You can use:
 
 * **Page** for simple content pages. [Example](https://lundegaard.github.io/design-system-template/guidelines/principles.html)
-* **Component** for component pages. The page contains live preview and code for your component. [Example](https://lundegaard.github.io/design-system-template/components/card.html)
 * **Landing** for overview of child pages. [Example](https://lundegaard.github.io/design-system-template/components/)
+* **Component** for component pages. The page contains live preview and code for your component. [Example](https://lundegaard.github.io/design-system-template/components/card.html)
+* **Pattern** is not content page, but this layout is used for live previews of components.
 
 Each layout can requires additional metadata in Front Matter. See below.
 
@@ -53,11 +54,30 @@ If you want to create a new simple page, create a new file `my-first-page.md` in
 
 Then visit `http://127.0.0.1:4000/my-first-page.html` and see your first page.
 
+### Landing page
+
+If you have list of components (or other group of pages), you can create summary page. This is landing page layout purpose.
+
+    ```
+    ---
+    layout: component-category
+    title: Overview
+    group: components
+    order: 1
+    permalink: /components/
+    description: Component overview description
+    ---
+    ```
+
+You do not need to define content of page. Layout simple takes other page in group `component` and create summary from them (from title and description).
+
+[See example](https://lundegaard.github.io/design-system-template/components/)
+
 ### Component page
 
 Component page contains pattern preview and principles how to use component. To accomplish that you need to define .md file with component and pattern with HTML code.
 
-Firstly create component page `components/button.md` like that:
+Create component page `components/button.md` like that:
 
     ```
     ---
@@ -87,8 +107,11 @@ Except general Front Matter metadata there are `variations`, which defines one o
 | `pattern`       | Path to HTML of pattern, relative to _patterns/ directory (required) |
 | `image`         | Linked image will be used instead of live pattern preview (optional) |
 
+Secondly you have to create pattern. See next chapter about Pattern
 
-Secondly you have to create pattern in _patterns/ directory. Create file with name you defined with component. In our example create file _patterns/button/button-primary.html with content:
+### Patern
+
+Pattern layout is not used for content pages, but it is used for live preview of HTML files. Another difference is patterns have to live in _patterns/ directory. If you continue with component example, you have to define pattern for button component. In our example create file `_patterns/button/button-primary.html` with content:
 
     ```
     ---
@@ -103,25 +126,12 @@ Secondly you have to create pattern in _patterns/ directory. Create file with na
 
 This source code is provided by developers and is example of usage of component.
 
-If you create files correctly, you will visit `http://127.0.0.1:4000/components/button.html` and see yours button component page. More examples you can find [here](https://github.com/lundegaard/design-system-template/tree/master/components)
+If you create files correctly, you will visit `http://127.0.0.1:4000/components/button.html` and see yours button component page and live preview of pattern. More examples you can find [here](https://github.com/lundegaard/design-system-template/tree/master/components)
+
+_Note: Certainly, your patterns previews will need external CSS and JS files to render correctly. You should edit HTML template used for live preview in `_layouts/pattern.html` and add necessary assets (CSS, JS, fonts etc.) you need for display HTML correctly. The assets usually lives in `assets/` folder._
 
 
-### Landing page
+## Custom layouts
 
-If you have list of components (or other group of pages), you can create summary page. This is landing page layout purpose.
-
-    ```
-    ---
-    layout: component-category
-    title: Overview
-    group: components
-    order: 1
-    permalink: /components/
-    description: Component overview description
-    ---
-    ```
-
-You do not need to define content of page. Layout simple takes other page in group `component` and create summary from them (from title and description).
-
-[See example](https://lundegaard.github.io/design-system-template/components/)
+If you want to create your custom layout, you can. Just create new layout file in `_layouts` folder and use it in your page or pattern files. For instance you can define several types of patterns previews with different background color.
 

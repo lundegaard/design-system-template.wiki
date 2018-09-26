@@ -1,4 +1,5 @@
 * Installation
+* Directory structure
 * Create content
   * Basic page
   * Component page

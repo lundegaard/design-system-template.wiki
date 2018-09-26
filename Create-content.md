@@ -12,15 +12,9 @@ Content of each page is saved in .md file, which Jekyll understands and can crea
     Lorem ipsum
     ```
 
-At the begging (between `---`) each file contains [Front Matter excerpt](https://jekyllrb.com/docs/front-matter/), which defines meta information about page. For instance title, description, url etc.
+At the begging (between `---`) each file contains [Front Matter excerpt](https://jekyllrb.com/docs/front-matter/), which defines meta information about page.
 
-Rest of file contains content in Markdown syntax. See [how to use Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
-
-## Front Matter metadata
-
-There exists several 
-
-| Name         | Description |
+| Metadata     | Description |
 |--------------|-------------|
 | layout       | Defines which templates will be used for creating the page. Design system templates defines page, component and landing layout |
 | title        | Name of page, propagate to title of page. |
@@ -29,10 +23,11 @@ There exists several
 | order        | Define position in navigation. |
 | group        | Define group of page in navigation |
 
+Rest of file contains content in Markdown syntax. See [how to use Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 ## Layouts
 
-The Design system template contains several layouts, which defines content of a page. You can use:
+The Design system template contains several layouts, which defines character of a page. You can use:
 
 * **Page** for simple content pages. [Example](https://lundegaard.github.io/design-system-template/guidelines/principles.html)
 * **Component** for component pages. The page contains live preview and code for your component. [Example](https://lundegaard.github.io/design-system-template/components/card.html)

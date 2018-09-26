@@ -1,4 +1,4 @@
-Configuration exists in `_config.yml` file.
+Configuration exists in `_config.yml` file. If you change configuration you have to restart jekyll server to apply the changes.
 
 ## Site settings
 

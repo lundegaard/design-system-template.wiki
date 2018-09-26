@@ -18,12 +18,15 @@ You can use Design System Template as Jekyll theme. Future propagation of change
 
 1. Install [Ruby](https://www.ruby-lang.org/en/documentation/installation/)
 2. In console install Ruby bundler and Jekyll by `gem install bundler jekyll`
-3. Add the following to your Gemfile
+3. At the end of Gemfile add following line
 
   ```ruby
   gem "jekyll-remote-theme"
   ```
 
-  and run `bundle install` to install the plugin
-
 4. Copy `_config.yml` file from this repository and uncomment line with `remote_theme: lundegaard/design-system-template`. Note: You may also specify a branch, tag, or commit to use by appending an `@` and the Git ref (e.g., `lundegaard/design-system-template@v1.0.0`). If you don't specify a Git ref, the `master` branch of the theme will be used.
+
+5. In console run `bundle install` to install the plugin
+6. In console run `bundle exec jekyll serve` to startup your design system locally.
+7. Visit `http://localhost:4000/design-system-template/` in your browser to see the design system.
+You can open it in your browser on address `http://localhost:4000/design-system-template/`

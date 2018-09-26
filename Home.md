@@ -6,7 +6,7 @@ Design System Template is tool for documentation principles and components of De
 Content is saved in .md files and formatted with Markdown syntax. See [how to use Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 
-## Markdown
+## Jekyll
 
 Design System Template is built on Jekyll, a static site generator which works quite well for managing the content. For more information [read documentation](https://jekyllrb.com/).
 

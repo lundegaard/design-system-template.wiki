@@ -37,9 +37,7 @@ Each layout can requires additional metadata in Front Matter. See below.
 
 ### Basic page
 
-If you want to create a new simple page:
-
-1. Create a new file `my-first-page.md` in the project root folder with this content:
+If you want to create a new simple page, create a new file `my-first-page.md` in the project root folder with this content:
 
     ```
     ---
@@ -53,16 +51,13 @@ If you want to create a new simple page:
     Lorem ipsum
     ```
 
-2. Go to `http://127.0.0.1:4000/my-first-page.html` and see your first page.
+Then visit `http://127.0.0.1:4000/my-first-page.html` and see your first page.
 
 ### Component page
 
-
-[See more examples](https://github.com/lundegaard/design-system-template/tree/master/components)
-
 Component page contains pattern preview and principles how to use component. To accomplish that you need to define .md file with component and pattern with HTML code.
 
-Firstly create component page like that:
+Firstly create component page `components/button.md` like that:
 
     ```
     ---
@@ -107,6 +102,8 @@ Secondly you have to create pattern in _patterns/ directory. Create file with na
     ```
 
 This source code is provided by developers and is example of usage of component.
+
+If you create files correctly, you will visit `http://127.0.0.1:4000/components/button.html` and see yours button component page. More examples you can find [here](https://github.com/lundegaard/design-system-template/tree/master/components)
 
 
 ### Landing page

@@ -28,35 +28,37 @@ You can use Design System Template as Jekyll theme. Future propagation of change
 
 3. Create `_config.yml` file with content
 
-`# Site settings`
-`title: Design System Template`
-`author: Lundegaard a.s.`
-`email: design-systems@lundegaard.eu`
-`baseurl: "/design-system-template" # the subpath of your site, e.g. /blog`
-`url: "https://lundegaard.github.io/" # the base hostname & protocol for your site`
+```
+# Site settings
+title: Design System Template
+author: Lundegaard a.s.
+email: design-systems@lundegaard.eu
+baseurl: "/design-system-template" # the subpath of your site, e.g. /blog
+url: "https://lundegaard.github.io/" # the base hostname & protocol for your site
 
-`# Build settings`
-`markdown: kramdown`
-`plugins:`
-  `- jekyll-feed`
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
 
-`# Setup pattern collection`
-`collections:`
-  `patterns:`
-    `output: true`
+# Setup pattern collection
+collections:
+  patterns:
+    output: true
 
-`# Overriding default colors`
-`branding:`
-  `logo_path: '/assets/logo.svg'`
-  `navigation_background_color: '#eee'`
-  `navigation_link_color: '#444'`
-  `navigation_link_color_hover: 'gray'`
-  `main_background_color: '#fff'`
-  `highlight_color: '#444'`
-  `code_background_color: '#f9f9f9'`
+# Overriding default colors
+branding:
+  logo_path: '/assets/logo.svg'
+  navigation_background_color: '#eee'
+  navigation_link_color: '#444'
+  navigation_link_color_hover: 'gray'
+  main_background_color: '#fff'
+  highlight_color: '#444'
+  code_background_color: '#f9f9f9'
   
-`# GTM analytics`
-`gtm_id: GTM-XXXXXX`
+# GTM analytics
+gtm_id: GTM-XXXXXX
+```
 
   Note: If you are using a Jekyll version less than 3.5.0, use the `gems` key instead of `plugins`.
 

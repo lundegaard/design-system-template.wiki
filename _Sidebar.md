@@ -1,3 +1,4 @@
+* [Home](https://github.com/lundegaard/design-system-template/wiki/Home)
 * [Installation](https://github.com/lundegaard/design-system-template/wiki/Instalation)
 * [Project structure](https://github.com/lundegaard/design-system-template/wiki/Project-structure)
 * [Create content](https://github.com/lundegaard/design-system-template/wiki/Create-content)

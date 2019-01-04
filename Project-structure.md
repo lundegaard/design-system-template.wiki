@@ -33,13 +33,13 @@ design-system-template/
 └── [other files]
 ```
 
-## `_data` folder
+## `_data`
 Data contains two files:
 
 * `locale.yml` is used for localize some UI string from English to any language.
 * `primary-nav.yml` is definition of left [navigation](https://github.com/lundegaard/design-system-template/wiki/Navigation).
 
-## `_patterns` folder
+## `_patterns`
 Patterns are code snippets of components used for live preview. Patterns are based on [custom collection](https://jekyllrb.com/docs/collections/), because they are used for live previews and code examples on component pages. [Front Matter](https://jekyllrb.com/docs/front-matter/) parameters:
 
 ```
@@ -51,7 +51,7 @@ layout: default
 You can also define custom layout, in `_layout` folder.
 
 
-## `_posts` folder
+## `_posts`
 Posts are used as simple blog feature. They are also based on [custom collection](https://jekyllrb.com/docs/collections/). [Front Matter](https://jekyllrb.com/docs/front-matter/) parameters:
 
 ```
@@ -63,7 +63,7 @@ categories: update
 ---
 ```
 
-## `assets` folder
+## `assets`
 Images, JS and CSS files needed for DS.
 
 ## Other folders
